@@ -1,0 +1,14 @@
+model,preprocessing,accuracy,seconds
+Logistic regression,raw 0-255,0.9228,6.0
+Logistic regression,scaled 0-1,0.9262,5.0
+Logistic regression,deskewed,0.9573,3.7
+k-nearest neighbours (k=3),scaled 0-1,0.9705,4.3
+k-nearest neighbours (k=3),deskewed,0.9834,4.5
+k-nearest neighbours (k=3),deskewed + PCA 50,0.9836,0.3
+Random forest (300 trees),scaled 0-1,0.9711,7.7
+Random forest (300 trees),deskewed,0.9769,13.1
+"SVM, RBF kernel",deskewed + PCA 50,0.989,7.0
+Neural net (1 hidden layer),scaled 0-1,0.982,10.2
+Neural net (1 hidden layer),deskewed,0.9853,7.3
+Convolutional net (PyTorch),scaled 0-1,0.9907,20.4
+Convolutional net (PyTorch),deskewed,0.9921,16.6
